@@ -17,3 +17,9 @@ Boote et al. (2026), Environmental Drivers and Distribution of Pathogenic *Vibri
 The preprint discusses discrepancies between biochemical identification and genome-based classification and reports ongoing inconsistencies in public database labels. The Methods (p. 35) describe TYGS and FastANI 1.33 for species identification. This directory is related to that taxonomic research, but its exact analysis date and relationship to the preprint snapshot have not been verified.
 
 See [the preprint guide](../PREPRINT_GUIDE.md).
+
+## Recorded procedure
+
+The recorded procedure obtains NCBI assembly metadata in JSON Lines format and uses jq to tabulate the database-reported best ANI matches and taxonomic status fields for the three named taxa. This is an audit of reported metadata, not a newly calculated ANI analysis.
+
+Source: [commands.sh](commands.sh). The commands have not been rerun or independently validated for this documentation.
