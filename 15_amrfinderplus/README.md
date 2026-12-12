@@ -11,3 +11,9 @@ Preserve original sample identifiers, assembly versions and software provenance 
 ## Associated study
 
 Boote et al. (2026), Environmental Drivers and Distribution of Pathogenic *Vibrio* Species in the Teign Estuary, UK. [bioRxiv version 1](https://doi.org/10.64898/2026.06.30.735665).
+
+## Manuscript correspondence
+
+The preprint Methods (p. 36) report AMRFinderPlus 4.2.7; Table 2 summarises genomic annotation findings. See the [retained version record](amrfinder-version.txt). Exact manuscript-table reconciliation remains outstanding.
+
+See [the preprint guide](../PREPRINT_GUIDE.md).

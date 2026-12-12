@@ -1,42 +1,40 @@
 # Environmental and comparative genomics of *Vibrio* from the Teign Estuary
 
-This repository preserves computational research records associated with the study of environmental *Vibrio* diversity in Devon, southwest England, together with related genome analyses.
+Computational research records associated with a study of estuarine bacterial diversity in Devon, southwest England.
 
 ## Associated preprint
 
-Boote, H., Coyle, N., Forde, A., Alexa, I., Burchell, M., Reynolds, S., Studholme, D. J. and Wagley, S. (2026). **Environmental Drivers and Distribution of Pathogenic *Vibrio* Species in the Teign Estuary, UK.** bioRxiv, version 1. [https://doi.org/10.64898/2026.06.30.735665](https://doi.org/10.64898/2026.06.30.735665).
+Boote, H., Coyle, N., Forde, A., Alexa, I., Burchell, M., Reynolds, S., Studholme, D. J. and Wagley, S. (2026). **Environmental Drivers and Distribution of Pathogenic *Vibrio* Species in the Teign Estuary, UK.** bioRxiv, version 1, posted 1 July 2026. [doi:10.64898/2026.06.30.735665](https://doi.org/10.64898/2026.06.30.735665).
 
-Collaborating institutions include the University of Exeter, Cefas and Friends of River Teign. See the preprint for the complete author contributions and experimental study.
+The study involves the University of Exeter, Cefas and Friends of River Teign. The preprint is available under CC BY 4.0; this does not establish a licence for every file in this repository.
 
-## Scientific context
+## Study overview
 
-The study considers environmental change, wastewater pollution and the diversity of estuarine bacteria in relation to coastal ecosystem health, public health and aquaculture. The preprint reports a diverse local *Vibrio* community and illustrates the importance of genome-based identification where conventional identification is ambiguous. It also discusses environmental antimicrobial resistance and experimental observations relevant to ecological and health risk.
+The study examined 91 environmental samples collected during 2023–2025, including water, sediment, shellfish and seaweed (Table 1). Whole-genome sequencing was performed on 53 presumptive *Vibrio* isolates, including a historical clinical comparator from Guernsey. Sequencing reads are associated with [NCBI BioProject PRJNA1453982](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1453982).
 
-The repository concentrates on computational genome research; it does not constitute the complete experimental record of the preprint.
+The preprint documents seasonal environmental variation, diversity of the local *Vibrio* community, the importance of genomic species identification and the relationship between computational annotations and experimental observations. In particular, biochemical identification alone did not reliably distinguish *V. alginolyticus* and *V. diabolicus*.
 
 ## Repository guide
 
 | Directory | Scope |
 | --- | --- |
-| [01_PhaME](01_PhaME/) | Historical comparative genome analysis and metadata |
+| [01_PhaME](01_PhaME/) | Comparative genome records and configurations cited in the preprint |
 | [07_cholerae](07_cholerae/) | Species-specific comparative records |
 | [10_unicycler](10_unicycler/) | Historical assembly records |
-| [12_hybracter](12_hybracter/) | Additional assembly records |
+| [12_hybracter](12_hybracter/) | Assembly batches, including an input manifest explicitly cited in the preprint |
 | [14_mlst](14_mlst/) | Sequence typing records |
 | [15_amrfinderplus](15_amrfinderplus/) | Computational annotation records |
 | [16_taxonomy_check](16_taxonomy_check/) | Genome-based taxonomic review |
 
-## Relationship to the preprint
-
-The preprint provides the biological and environmental context for these records. Repository numbering reflects research development, not necessarily a single sequential workflow. The precise correspondence between retained files and the version 1 manuscript has not yet been reconciled; some files may represent subsequent investigations. Do not assume all repository analyses were reported in version 1.
+See [PREPRINT_GUIDE.md](PREPRINT_GUIDE.md) for manuscript-to-repository navigation, reported software versions and limits on correspondence.
 
 ## Status and interpretation
 
-Taxon names in filenames may reflect provisional assignments. Preserve original sample identifiers, versioned accessions and software provenance. Computational annotations alone do not establish clinical phenotypes, and environmental detection does not establish infection risk for an individual. Distinguish historical outputs from subsequently reviewed assemblies.
+Version 1 describes the original study; this repository may contain later analyses. The presence of a file does not establish that it generated a particular published figure. Preserve assembly versions, sample identifiers and software provenance. Computational annotations do not independently establish phenotypes, and environmental detection does not establish individual infection risk.
 
-## Citation and related resources
+Cite the preprint and identify the repository commit used. This repository is not the complete experimental record.
 
-Cite the preprint above when discussing the associated study and identify the repository commit used when citing computational records. The preprint version linked here is not a peer-reviewed journal version.
+## Related resources
 
 - [Bacterial genome assembly catalogue](https://github.com/davidjstudholme/assembling-bacterial-genomes): separate assembly provenance resource.
 - [NCBI Assembly](https://www.ncbi.nlm.nih.gov/assembly/)

@@ -11,3 +11,9 @@ Preserve original sample identifiers, assembly versions and software provenance 
 ## Associated study
 
 Boote et al. (2026), Environmental Drivers and Distribution of Pathogenic *Vibrio* Species in the Teign Estuary, UK. [bioRxiv version 1](https://doi.org/10.64898/2026.06.30.735665).
+
+## Manuscript correspondence
+
+The preprint Methods (p. 34) report Unicycler 0.5.1 for short-read and hybrid assembly. This directory preserves related historical records; the precise assembly versions used in the manuscript remain to be reconciled.
+
+See [the preprint guide](../PREPRINT_GUIDE.md).
