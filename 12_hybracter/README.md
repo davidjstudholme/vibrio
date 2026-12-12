@@ -16,3 +16,9 @@ Preserve original sample identifiers, assembly versions and software provenance 
 ## Associated study
 
 Boote et al. (2026), Environmental Drivers and Distribution of Pathogenic *Vibrio* Species in the Teign Estuary, UK. [bioRxiv version 1](https://doi.org/10.64898/2026.06.30.735665).
+
+## Manuscript correspondence
+
+The preprint Methods (p. 35) report Hybracter 0.11.2 for long-read assembly and explicitly cite the [first batch input manifest](P0213_250813_11813/02_hybracter/hybracter.input.csv). The [second batch manifest](P0232_251203_11813_10386/02_hybracter/hybracter.input.csv) is also retained. Its precise relationship to the manuscript cohort has not been verified.
+
+See [the preprint guide](../PREPRINT_GUIDE.md).
