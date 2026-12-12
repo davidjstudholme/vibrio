@@ -52,3 +52,7 @@ The manuscript additionally reports TYGS for species identification and NCBI PGA
 - Verify the precise source files used for each manuscript figure and table.
 
 No analytical results or accession inventories were changed in preparing this guide.
+
+## Submission reconciliation update
+
+See [genome submission provenance](GENOME_SUBMISSIONS.md) for a partial correspondence-derived inventory of 29 records. Exact manuscript-to-assembly reconciliation remains outstanding.
