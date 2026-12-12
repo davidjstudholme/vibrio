@@ -17,3 +17,9 @@ Boote et al. (2026), Environmental Drivers and Distribution of Pathogenic *Vibri
 The preprint Methods (p. 36) report AMRFinderPlus 4.2.7; Table 2 summarises genomic annotation findings. See the [retained version record](amrfinder-version.txt). Exact manuscript-table reconciliation remains outstanding.
 
 See [the preprint guide](../PREPRINT_GUIDE.md).
+
+## Recorded procedure
+
+The command record identifies AMRFinderPlus, a Conda environment and software version recording. The retained annotation outputs are research records, not independently validated phenotypic measurements.
+
+Source: [commands.sh](commands.sh). The commands have not been rerun or independently validated for this documentation.
