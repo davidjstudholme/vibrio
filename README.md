@@ -39,3 +39,7 @@ Cite the preprint and identify the repository commit used. This repository is no
 - [Bacterial genome assembly catalogue](https://github.com/davidjstudholme/assembling-bacterial-genomes): separate assembly provenance resource.
 - [NCBI Assembly](https://www.ncbi.nlm.nih.gov/assembly/)
 - [LPSN](https://lpsn.dsmz.de/)
+
+## Genome deposits
+
+See [genome submission provenance](GENOME_SUBMISSIONS.md) and the [machine-readable inventory](genome_submissions.tsv) for the 29 Vibrio records reported in GenBank correspondence. [Related Pseudomonas and Ectopseudomonas deposits](RELATED_PSEUDOMONAS_DEPOSITS.md) are documented separately.
