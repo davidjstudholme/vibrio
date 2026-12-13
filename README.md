@@ -2,6 +2,8 @@
 
 Computational research records associated with a study of estuarine bacterial diversity in Devon, southwest England.
 
+[Exeter 11671 · EXE and Guernsey](exeter-11671/README.md) links sequencing QC to 12 BioSamples across two projects and identifies one unmatched label.
+
 ## Associated preprint
 
 Boote, H., Coyle, N., Forde, A., Alexa, I., Burchell, M., Reynolds, S., Studholme, D. J. and Wagley, S. (2026). **Environmental Drivers and Distribution of Pathogenic *Vibrio* Species in the Teign Estuary, UK.** bioRxiv, version 1, posted 1 July 2026. [doi:10.64898/2026.06.30.735665](https://doi.org/10.64898/2026.06.30.735665).
