@@ -45,3 +45,7 @@ Cite the preprint and identify the repository commit used. This repository is no
 ## Genome deposits
 
 See [genome submission provenance](GENOME_SUBMISSIONS.md) and the [machine-readable inventory](genome_submissions.tsv) for the 29 Vibrio records reported in GenBank correspondence. [Related Pseudomonas and Ectopseudomonas deposits](RELATED_PSEUDOMONAS_DEPOSITS.md) are documented separately.
+
+---
+
+[David J. Studholme](https://github.com/davidjstudholme) · [Research catalogue](https://github.com/davidjstudholme/davidjstudholme/blob/main/RESEARCH_CATALOGUE.md)
